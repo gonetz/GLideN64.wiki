@@ -1,7 +1,7 @@
 If you want to make translation of user interface controls and tooltips to your language, you need to 
 
 1. install and run Qt Linguist:
-[doc.qt.io/qt-4.8/linguist-translators.html](doc.qt.io/qt-4.8/linguist-translators.html)
+[doc.qt.io/qt-4.8/linguist-translators.html](http://doc.qt.io/qt-4.8/linguist-translators.html)
 
 
 2. take special .ts file, which contains all strings to translate, load translation file into Qt Linguist and make translation.
