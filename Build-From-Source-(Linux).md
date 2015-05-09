@@ -30,7 +30,7 @@ Run the following commands (might need root permissions use either su or sudo):
 **chmod +x getRevision.sh**  
 **./getRevision.sh**  
 
-_Note:The step above might fail because we did not get the files from a git repository. There is no easy solution to this other than to manually create a Revision.h file in the /src directory containing #define PLUGIN_REVISON "1". This should be resolved in the future._
+_Note:The step above might fail because we did not get the files from a git repository. There is no easy solution to this other than to manually create a Revision.h file in the /src directory containing #define PLUGIN_REVISION "1". This should be resolved in the future._
 
 **mkdir build**  
 **cd build**  
