@@ -6,6 +6,8 @@
 
 -add Prerequisites (Visual Studio version, OS)
 
+-add corrective steps if Visual Studio can't find freetype files.
+
 ### download and build freetype:
 1. download freetype from http://sourceforge.net/projects/freetype/files/freetype2/2.5.3/ft253.zip/download
 2. extract the Archive
@@ -14,9 +16,9 @@
 
    To build the release version select configuration  "Release Multithreaded"
 5. Press F7 or choose Build > Build Solution from the menu bar.
-6. create a new Folder named "freetype" in the diretory where you cloned GLideN64
+6. create a new Folder named "freetype" in the directory where you cloned GLideN64
 7. copy the "include" folder from the archive to "freetype"
-8. create a new folde in freetype, name it "lib"
+8. create a new folder in freetype, name it "lib"
 9. open freetype-2.5.3/objs/win32/vc2010, copy the content to your "lib" folder
 
 ### mupen64plus version:
