@@ -32,9 +32,9 @@
 
 ### zilmar spec version:
 1. use getRevision.sh to generate the Revision.h header, if you have problems with this script you can create Revision.h manually and add this line: #define PLUGIN_REVISION "0"
-2. You need to build GLideNUI, there are no instructions yet but you can download it from here: 
+2. You need to build GLideNUI, there are no instructions yet ~~but you can download it from here:
    https://drive.google.com/file/d/0B0YqMPjGo3B2N2lUcFNveWlTeUU/view?usp=sharing
-   put GLideNUI.lib in src/GLideNUI/release
+   put GLideNUI.lib in src/GLideNUI/release~~ (the UI changed this is not valid anymore)
 3. Open projects/msvc12/GLideN64.sln
 4. To build the debug version select configuration "Debug"
 
