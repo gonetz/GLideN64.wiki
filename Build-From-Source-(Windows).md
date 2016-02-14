@@ -41,7 +41,7 @@
 
      `configure.bat -no-freetype -no-libpng -no-crt -c++11 -mp -release -opensource -static -nomake tests -nomake examples -prefix C:\Qt\qt-5_4_0-x86-msvc2013-static-build -platform win32-msvc2013 -opengl desktop -skip webkit`
 
-     `nmake`
+     `nmake install`
 
 Build will take time. Wait.
 * Download Visual Studio Add-in for Qt5 from the same [download page](http://www.qt.io/download-open-source/#section-2). Install.
