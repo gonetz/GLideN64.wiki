@@ -10,8 +10,6 @@ I can only list the Fedora package names but a quick search on the net should be
 gcc
 gcc-c++
 cmake
-boost-devel
-boost-static
 libstdc++-static
 libX11-devel
 mesa-libGL-devel
@@ -25,7 +23,7 @@ You will need to compile libpng 1.4.xx from source too, since Ubuntu uses an old
 ##Initial Setup
 At the moment the sources are only available in the binary zip file. Download and extract to a location of your choice.
 
-Open Terminal and change the directory to the folder containing "getRevision.sh" (Typically src/src folder).
+Open Terminal and change the directory to the folder containing "getRevision.sh" (Typically in the "src" folder).
 
 Run the following commands (might need root permissions use either su or sudo):
 
