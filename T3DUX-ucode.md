@@ -1,4 +1,4 @@
-Introduction:
+**Introduction:**
 
 Last Legion UX, Shin Nihon Pro Wrestling Toukon Road - Brave Spirits and Shin Nihon Pro Wrestling Toukon Road 2 - The Next Generation uses a undocumented Nintendo ucode called T3DUX.
 
@@ -8,7 +8,7 @@ It is an evolution of the turbo3d microcode which is used only by one game in it
 
 The major change in T3DUX compared to turbo3d is what we can called a colors & texture coordinates state.
 
-Description of the changes:
+**Description of the changes:**
 
 Here an example of a turbo display list in T3DUX:
 
@@ -48,7 +48,7 @@ However with the ORed, you may have F5000000 F8100000. It would mean tile 1.
 
 Note that usually this last byte in this second line is not nil at the very beginning of the list, the rest being nil. It would mean that the same tile is used for the entire list.
 
-Comments & Conclusion:
+**Comments & Conclusion:**
 
 The code does also some weird comparison between the information contained in the vertex to skip their drawing. The first half of the 32 bits word of the object stated is used for this purpose. It would be most likely to avoid drawing triangles which are actually not visible. 
 
