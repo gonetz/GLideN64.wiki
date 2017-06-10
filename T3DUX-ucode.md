@@ -12,7 +12,12 @@ Description of the changes:
 
 Here an example of a turbo display list in T3DUX:
 
-https://user-images.githubusercontent.com/8987490/26852033-15169300-4b0d-11e7-89f0-fb574e7b870c.png
+0x00000000	global state
+0x802F8B58	object state
+0x802FA438	vertex state
+0x80206FA8	tri, texture colors and texture coordinates pointer list
+0x802FBC00	colors and texture coordinates state
+0x00000238	place in DMEM where to store colors and texture coordinates (not relevant for HLE)
 
 There is two more 32 bits words than the standard turbo3d.
 
@@ -20,7 +25,8 @@ The global state works in the same way than turbo3d. The treatment of the RDP co
 
 The object state is a slightly different:
 
-https://cloud.githubusercontent.com/assets/8987490/26789137/a39a3e5a-4a0f-11e7-84c3-6e356273a028.png
+![](https://cloud.githubusercontent.com/assets/8987490/26789137/a39a3e5a-4a0f-11e7-84c3-6e356273a028.png)		
+
 
 The simple matrix is downloaded from the object state memory address + 0x0018 (if the flag is 0x00).
 
