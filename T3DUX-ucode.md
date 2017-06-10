@@ -12,12 +12,7 @@ Description of the changes:
 
 Here an example of a turbo display list in T3DUX:
 
-0x00000000	global state
-0x802F8B58	object state
-0x802FA438	vertex state
-0x80206FA8	tri, texture colors and texture coordinates pointer list
-0x802FBC00	colors and texture coordinates state
-0x00000238	place in DMEM where to store colors and texture coordinates (not relevant for HLE)
+![](https://user-images.githubusercontent.com/8987490/26852033-15169300-4b0d-11e7-89f0-fb574e7b870c.png)
 
 There is two more 32 bits words than the standard turbo3d.
 
@@ -26,7 +21,6 @@ The global state works in the same way than turbo3d. The treatment of the RDP co
 The object state is a slightly different:
 
 ![](https://cloud.githubusercontent.com/assets/8987490/26789137/a39a3e5a-4a0f-11e7-84c3-6e356273a028.png)		
-
 
 The simple matrix is downloaded from the object state memory address + 0x0018 (if the flag is 0x00).
 
@@ -40,7 +34,7 @@ The colors and textures coordinates are processed when running the "tri, colors 
 
 Here what you do have in this list as an example (the list contains many of those):
 
-https://cloud.githubusercontent.com/assets/8987490/26789403/7d45a216-4a10-11e7-9963-53284721ec72.png
+![](https://cloud.githubusercontent.com/assets/8987490/26789403/7d45a216-4a10-11e7-9963-53284721ec72.png)
 
 the first line ( 0x740) from this list are, as for turbo3d, are the pointers to 3 vertex of the triangles (so here v0 = 00, v1 = 01, v2 = 02, flag = 00) as you can find in the the vertex state but also the pointer to the 3 colors of those triangles in the textures coordinates and colors state. If you have vertex 00, you pick up the very first color in textures coordinates and colors state.
 
