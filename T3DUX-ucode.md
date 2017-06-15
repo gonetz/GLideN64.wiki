@@ -20,7 +20,7 @@ The global state works in the same way than turbo3d. The treatment of the RDP co
 
 The object state is a slightly different:
 
-![](https://cloud.githubusercontent.com/assets/8987490/26789137/a39a3e5a-4a0f-11e7-84c3-6e356273a028.png)		
+![](https://user-images.githubusercontent.com/8987490/27201890-a586fda8-521f-11e7-91b0-91d970eee822.png)	
 
 The simple matrix is downloaded from the object state memory address + 0x0018 (if the flag is 0x00).
 
