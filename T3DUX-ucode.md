@@ -36,20 +36,17 @@ Here what you do have in this list as an example (the list contains many of thos
 
 ![](https://cloud.githubusercontent.com/assets/8987490/26789403/7d45a216-4a10-11e7-9963-53284721ec72.png)
 
-the first line ( 0x740) from this list are, as for turbo3d, are the pointers to 3 vertex of the triangles (so here v0 = 00, v1 = 01, v2 = 02, flag = 00) as you can find in the the vertex state but also the pointer to the 3 colors of those triangles in the textures coordinates and colors state. If you have vertex 00, you pick up the very first color in textures coordinates and colors state.
+the first line ( 0x740) from this list are, as for turbo3d, are the pointers to 3 vertex of the triangles (so here v0 = 00, v1 = 01, v2 = 02, flat shading flag = 00) as you can find in the the vertex state but also the pointer to the 3 colors of those triangles in the textures coordinates and colors state. If you have vertex 00, you pick up the very first color in textures coordinates and colors state. When the flag for flating shading is not 2 but zero, flat shading is used and the 3 vertex composing the triangle uses the same color, located in the colors and texture coordinates state by the last byte of this line.
 
-the second line ( 0x744) provides 3 pointers to the textures coordinates for each vertex. You need to shift left them by 2 to get the right place in memory of the textures coordinates and colors state. So for instance you have 4a, you shift left by 2, you get 296 in decimal (0x128 in hex), this is the number of bytes you need to calculate to reach the right place in memory.
+the second line ( 0x744) provides 3 pointers to the textures coordinates for each vertex. You need to shift left them by 2 to get the right place in memory of the textures coordinates and colors state. So for instance you have 4a, you shift left by 2, you get 296 in decimal (0x128 in hex), this is the number of bytes you need to calculate to reach the right place in memory. The last byte is uses only when it is different than zero. This byte is shifted left by 20 (0x14) and then the results is ORed to the second 32 bits word of F5 command that we saved earlier. So for instance if it would be 0x80 (being a negative byte), then it would be 0xF8. We would have then for instance:
 
-The last byte is a bit less clear for the time being. It is done only when the last byte is different than zero. Currently what I understand is that this byte is shifted left by 20 (0x14) and then the results is ORed to the second 32 bits word of F5 command that we saved earlier. So for instance if it would be 0x80 (being a negative byte), then it would be 0xF8. We would have then for instance:
+F5400800 F**8**000000
 
-F5400800 F8000000
+At this place the 8 would mean tile 0.
 
-However with the ORed, you may have F5000000 F8100000. It would mean tile 1.
+However you may have 0x81, you may have F5000000 F8100000. It would mean palette 1.
 
-Note that usually this last byte in this second line is not nil at the very beginning of the list, the rest being nil. It would mean that the same tile is used for the entire list.
 
 **Comments & Conclusion:**
-
-The code does also some weird comparison between the information contained in the vertex to skip their drawing. The first half of the 32 bits word of the object stated is used for this purpose. It would be most likely to avoid drawing triangles which are actually not visible. 
 
 The code is not very well written and it is doubtful that it broughts real advantages compared to the F3DEX. It is not surprising that this ucode was not provided and/or used by other company than Yuke's Media Creation. Would you play on real N64 Last Legion UX, you can suffer some drop of performances when explosions occurs.
