@@ -16,7 +16,7 @@ Here an example of a turbo display list in T3DUX:
 
 There is two more 32 bits words than the standard turbo3d.
 
-The global state works in the same way than turbo3d. The treatment of the RDP command list nearly the same, however the last F5 command (Set Tile) processed in the list is send to the RDP but also saved in a place in memory, the second 32 bits word being ANDed by 0xFF0FFFFF. It will be used back when the textures are processed with the generation of the triangles.
+The global state works in the same way than turbo3d. The treatment of the RDP command list is nearly the same, however the last F5 command (Set Tile) processed in the list is send to the RDP but also saved in a place in memory, the second 32 bits word being ANDed by 0xFF0FFFFF. It will be used back when the textures are processed with the generation of the triangles.
 
 The object state is a slightly different:
 
