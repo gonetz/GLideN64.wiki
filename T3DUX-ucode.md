@@ -44,7 +44,7 @@ F5400800 0**8**000000
 
 At this place the 8 would mean tile 0 and palette 0.
 
-However you may have 0x81, you may have F5000000 F8100000. It would mean tile 0 and palette 1.
+However you may have 0x81, you may have F5000000 08100000. It would mean tile 0 and palette 1.
 
 **Comments & Conclusion:**
 
