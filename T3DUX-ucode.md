@@ -6,7 +6,7 @@ Shin Nihon Pro Wrestling Toukon Road - Brave Spirits uses the version 0.83 and t
 
 It is an evolution of the turbo3d microcode which is used only by one game in its original format, Dark Rift.
 
-The major change in T3DUX compared to turbo3d is what we can called a colors & texture coordinates state.
+The major change in T3DUX compared to turbo3d is what we can call a colors & texture coordinates state.
 
 **Description of the changes:**
 
