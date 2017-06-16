@@ -49,4 +49,4 @@ However you may have 0x81, you may have F5000000 F8100000. It would mean palette
 
 **Comments & Conclusion:**
 
-The code is not very well written and it is doubtful that it broughts real advantages compared to the F3DEX. It is not surprising that this ucode was not provided and/or used by other company than Yuke's Media Creation. Would you play on real N64 Last Legion UX, you can suffer some drop of performances when explosions occurs.
+The modification of the code is not very well written and it is doubtful that it broughts real advantages compared to the F3DEX. It is not surprising that this ucode was not provided and/or used by other company than Yuke's Media Creation. Would you play on real N64 Last Legion UX, you can suffer some drop of performances when explosions occurs.
