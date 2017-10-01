@@ -25,7 +25,17 @@
 
 ## zilmar spec version:
 
-### How to build GLideNUI:
+### How to build GLideNUI.
+
+GLideNUI uses static build of QT libraries. You may build them from sources (right way) or download archive with precompiled ready to use libs (lazy way).
+
+### Lazy way:
+
+* Download archive: qt-5_7_1-x86-msvc2015-static.7z
+https://drive.google.com/open?id=0B0YqMPjGo3B2OUV6Q0dxT184d28
+* Unpack it somewhere, for example to C:\QT. You should get C:\QT\qt-5_7_1-x86-msvc2015-static after unpack
+
+### Right way:
 
 Prerequisites:
 * Python is necessary for building QT from sources. Download and install [Python for Windows](https://www.python.org/downloads/windows/) somewhere. This instruction implies that it is installed in C:\Tools\Python
@@ -50,6 +60,9 @@ jom
 jom install
 ```
 Build will take time. Wait.
+
+### Setup Visual Studio to work with QT
+
 * You need QT add-in for Visual Studio.
 For Visual Studio 2013 download the add-in from [download page](http://www.qt.io/download-open-source/#section-2). Install.
 For Visual Studio 2015, open Tools=>Extensions and Updates=>Online. Search for QT. Install QT Visual Studio tools.
