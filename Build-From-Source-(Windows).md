@@ -69,11 +69,12 @@ Build will take time. Wait.
 
 ### Setup Visual Studio to work with QT
 
-* You need QT add-in for Visual Studio.
-For Visual Studio 2013 download the add-in from [download page](http://www.qt.io/download-open-source/#section-2). Install.
+* You need QT add-in for Visual Studio.  
+For Visual Studio 2013 download the add-in from [download page](http://www.qt.io/download-open-source/#section-2). Install.  
 For Visual Studio 2015, open Tools=>Extensions and Updates=>Online. Search for QT. Install QT Visual Studio tools.
 * Restart Visual Studio.
-* Open Visual Studio solution GLideNUI.sln It is located in projects/msvc12 folder for MSVS 2013 and projects/msvc15 for MSVS 2015
+* Open Visual Studio solution GLideNUI.sln  
+It is located in projects/msvc12 folder for MSVS 2013 and projects/msvc15 for MSVS 2015
 * Open QT5 - QTOptions dialog and add path to your QT build
 * Right click on GLideNUI solution and select Change Solution QT version. Select your build.
 * Build solution.
