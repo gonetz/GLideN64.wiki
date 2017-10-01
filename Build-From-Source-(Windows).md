@@ -31,7 +31,9 @@ GLideNUI uses static build of QT libraries. You may build them from sources (rig
 
 ### Lazy way:
 
-* Download archive: [qt-5_7_1-x86-msvc2015-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2OUV6Q0dxT184d28)
+* Download archive with staic QT build.  
+Visual Studio 2013 [qt-5_7_1-x86-msvc2013-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2T2lzNHVDd2ZIWmc)
+Visual Studio 2015 [qt-5_7_1-x86-msvc2015-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2OUV6Q0dxT184d28)
 * Unpack it somewhere, for example to C:\QT. You should get C:\QT\qt-5_7_1-x86-msvc2015-static after unpack
 * Go to [Setup Visual Studio to work with QT](#setup-visual-studio-to-work-with-qt)
 
@@ -46,7 +48,11 @@ Build steps:
 * Download QT sources from here: [https://download.qt.io/archive/qt/](https://download.qt.io/archive/qt/)
 I recommend to use QT version 5.7.1 atm. This version is not newest one, but GLideN64 has simple GUI and does not use fancy features. Instruction below corresponds to 5.7.1 Different version may require different steps.
 * Unpack downloaded archive somewhere, for example C:\QT\qt-everywhere-opensource-src
-* Go to C:\QT\qt-everywhere-opensource-src\qtbase\mkspecs\common folder. In that folder find file msvc-desktop.conf. Open it in any text editor and replace all occurrences of "-MD" by "-MT", case sensitive.
+* Go to C:\QT\qt-everywhere-opensource-src\qtbase\mkspecs\common folder. In that folder find file msvc-desktop.conf. Open it in any text editor and replace all occurrences of "-MD" by "-MT", case sensitive.  
+**Important:** If you use Visual Studio **2013**, find in this file line
+`MAKEFILE_GENERATOR = MSVC.NET`
+and remove it.  
+Save your changes.
 * Decide, where your want to see compiled QT build. For example, C:\Qt\qt-5_7_1-x86-msvc2015-static
 * Open Visual Studio command prompt. In command line window type
 ```
