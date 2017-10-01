@@ -32,7 +32,7 @@ GLideNUI uses static build of QT libraries. You may build them from sources (rig
 ### Lazy way:
 
 * Download archive with staic QT build.  
-Visual Studio 2013 [qt-5_7_1-x86-msvc2013-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2T2lzNHVDd2ZIWmc)
+Visual Studio 2013 [qt-5_7_1-x86-msvc2013-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2T2lzNHVDd2ZIWmc)  
 Visual Studio 2015 [qt-5_7_1-x86-msvc2015-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2OUV6Q0dxT184d28)
 * Unpack it somewhere, for example to C:\QT. You should get C:\QT\qt-5_7_1-x86-msvc2015-static after unpack
 * Go to [Setup Visual Studio to work with QT](#setup-visual-studio-to-work-with-qt)
