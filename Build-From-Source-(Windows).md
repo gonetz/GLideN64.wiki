@@ -3,9 +3,9 @@
 ## Prerequisites:
 
 * Minimal supported OS version : Windows 7 32 bit
+* MS Visual Studio 2013 or MS Visual Studio 2015 (recommended!)
 * [Git for Windows](https://git-for-windows.github.io/) Download and install. Open Git Bash console in your workspace folder, clone GLideN64. To clone type:
 `git clone https://github.com/gonetz/GLideN64.git`
-* MS Visual Studio 2013 or MS Visual Studio 2015 (recommended!)
 * Set two environment variables (right click on This Computer=>Properties=>Additional system parameters=>Environment variables=>Create)
 1. N64PluginsDir . Set its value as path to Plugin folder for zilmar-spec emulators, such as Project64
 2. Mupen64PluginsDir . Set its value as path to folder with plugins for mupen64plus
