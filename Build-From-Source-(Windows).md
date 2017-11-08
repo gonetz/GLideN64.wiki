@@ -12,7 +12,7 @@
 
 ## Build mupen64plus version:
 * all necessary libs are already in the project.
-*  Run Visual Studio. Solution file for Visual Studio 2013 projects/msvc12/GLideN64.sln , for Visual Studio 2015 projects/msvc15/GLideN64.sln
+*  Run Visual Studio. Solution file for Visual Studio 2013 projects/msvc12/GLideN64.sln , for Visual Studio 2015 projects/msvc2015/GLideN64.sln
 *  To build the debug version select configuration "Debug_mupenplus"
    To build the release version select configuration "Release_mupenplus"
 *  Press F7 or choose Build > Build Solution from the menu bar.
@@ -69,13 +69,13 @@ For Visual Studio 2013 download the add-in from [download page](http://www.qt.io
 For Visual Studio 2015, open Tools=>Extensions and Updates=>Online. Search for QT. Install QT Visual Studio tools.
 * Restart Visual Studio.
 * Open Visual Studio solution GLideNUI.sln  
-It is located in projects/msvc12 folder for MSVS 2013 and projects/msvc15 for MSVS 2015
+It is located in projects/msvc12 folder for MSVS 2013 and projects/msvc2015 for MSVS 2015
 * Open QT5 - QTOptions dialog and add path to your QT build
 * Right click on GLideNUI solution and select Change Solution QT version. Select your build.
 * Build solution.
 
 ### How to build GLideN64:
-*  Open solution GLideN64.sln It is located in projects/msvc12 folder for MSVS 2013 and projects/msvc15 for MSVS 2015
+*  Open solution GLideN64.sln It is located in projects/msvc12 folder for MSVS 2013 and projects/msvc2015 for MSVS 2015
 *  To build the debug version select configuration "Debug"
    To build the release version select configuration "Release"
 *  Press F7 or choose Build > Build solution from the menu bar.
