@@ -16,9 +16,9 @@ mesa-libGL-devel
 freetype-devel
 
 ### Ubuntu
-sudo apt-get install gcc g++ cmake libgl1-mesa-dev libboost-system-dev libboost-filesystem-dev libfreetype6-dev libmupen64plus-dev zlib1g-dev
+sudo apt-get install gcc g++ cmake libgl1-mesa-dev libfreetype6-dev libmupen64plus-dev zlib1g-dev
 
-You will need to compile libpng 1.4.xx from source too, since Ubuntu uses an old version of this library (1.2.xx). Take a look at [issue #461](https://github.com/gonetz/GLideN64/issues/461) for more details.
+Ubuntu 14 and older: you will need to compile libpng 1.4.xx from source too, since Ubuntu uses an old version of this library (1.2.xx). Take a look at [issue #461](https://github.com/gonetz/GLideN64/issues/461) for more details.
 
 ## Initial Setup
 At the moment the sources are only available in the binary zip file. Download and extract to a location of your choice.
