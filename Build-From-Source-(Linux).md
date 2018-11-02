@@ -55,7 +55,7 @@ If all goes well the compile should complete with no errors and a plugin folder 
 
 Given that this is a linux guide I am going to assume that you are using mupen64plus. Run the following commands to copy the plugin to the correct directory:
 
-**cd plugin/release**  
+**cd plugin/Release**  
 **cp mupen64plus-video-GLideN64.so  /usr/local/lib/mupen64plus**
 
 _Note: You will need root permisions for the copy command. Use su on Fedora and sudo on Ubuntu._
