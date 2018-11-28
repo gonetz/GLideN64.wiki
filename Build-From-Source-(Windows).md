@@ -3,7 +3,7 @@
 ## Prerequisites:
 
 * Minimal supported OS version : Windows 7 32 bit
-* MS Visual Studio 2013 or MS Visual Studio 2015 (recommended!)
+* MS Visual Studio 2013 or newer. MS Visual Studio 2015 or 2017 recommended.
 * [Git for Windows](https://git-for-windows.github.io/) Download and install. Open Git Bash console in your workspace folder, clone GLideN64. To clone type:
 `git clone https://github.com/gonetz/GLideN64.git`
 * Set two environment variables (right click on This Computer=>Properties=>Additional system parameters=>Environment variables=>Create)
@@ -12,7 +12,7 @@
 
 ## Build mupen64plus version:
 * all necessary libs are already in the project.
-*  Run Visual Studio. Solution file for Visual Studio 2013 projects/msvc12/GLideN64.sln , for Visual Studio 2015 projects/msvc2015/GLideN64.sln
+*  Run Visual Studio. Solution file for Visual Studio: projects/msvc/GLideN64.sln
 *  To build the debug version select configuration "Debug_mupenplus"
    To build the release version select configuration "Release_mupenplus"
 *  Press F7 or choose Build > Build Solution from the menu bar.
@@ -30,7 +30,7 @@ GLideNUI uses static build of QT libraries. You may build them from sources (rig
 Visual Studio 2013 [qt-5_7_1-x86-msvc2013-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2T2lzNHVDd2ZIWmc)  
 Visual Studio 2015 [qt-5_7_1-x86-msvc2015-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2OUV6Q0dxT184d28)  
 Visual Studio 2017 [qt-5_7_1-x86-msvc2017-static.7z](https://drive.google.com/open?id=19DtIm6zPBS-7zDD7HEOKcownrVaehrxD)  
-* Unpack it somewhere, for example to C:\QT. You should get C:\QT\qt-5_7_1-x86-msvc2013-static or C:\QT\qt-5_7_1-x86-msvc2015-static after unpack
+* Unpack it somewhere, for example to C:\QT. You should get C:\QT\qt-5_7_1-x86-msvc2013-static, C:\QT\qt-5_7_1-x86-msvc2015-static or C:\QT\qt-5_7_1-x86-msvc2017-static after unpack
 * Go to [Setup Visual Studio to work with QT](#setup-visual-studio-to-work-with-qt)
 
 ### Right way:
@@ -67,16 +67,16 @@ Build will take time. Wait.
 
 * You need QT add-in for Visual Studio.  
 For Visual Studio 2013 download the add-in from [download page](http://www.qt.io/download-open-source/#section-2). Install.  
-For Visual Studio 2015, open Tools=>Extensions and Updates=>Online. Search for QT. Install QT Visual Studio tools.
+For Visual Studio 2015 or newer, open Tools=>Extensions and Updates=>Online. Search for QT. Install QT Visual Studio tools.
 * Restart Visual Studio.
-* Open Visual Studio solution GLideNUI.sln  
-It is located in projects/msvc12 folder for MSVS 2013 and projects/msvc2015 for MSVS 2015
+* Open Visual Studio solution GLideN64.sln It is located in projects/msvc folder
 * Open QT5 - QTOptions dialog and add path to your QT build
-* Right click on GLideNUI solution and select Change Solution QT version. Select your build.
-* Build solution.
+* Right click on GLideN64 solution and select Change Solution QT version. Select your build.
+* Select "Debug" or "Release" configuration.
+* Build GLideNUI project.
 
 ### How to build GLideN64:
-*  Open solution GLideN64.sln It is located in projects/msvc12 folder for MSVS 2013 and projects/msvc2015 for MSVS 2015
+*  Open solution GLideN64.sln It is located in projects/msvc folder
 *  To build the debug version select configuration "Debug"
    To build the release version select configuration "Release"
 *  Press F7 or choose Build > Build solution from the menu bar.
