@@ -302,3 +302,9 @@ The terrain in Star Wars Episode I: Battle for Naboo is huge and without any fog
 Some great explosions effects are often shown in Star Wars Episode I: Battle for Naboo
 
 ![](https://user-images.githubusercontent.com/8987490/53647747-79c36c00-3c3e-11e9-9fbb-546b15724390.png)
+
+Splendid reflection mapping effects are sometimes used
+
+![](https://user-images.githubusercontent.com/8987490/53648174-885e5300-3c3f-11e9-9a04-faa0dab14e56.png)
+
+As you may see, both games are simply amazing for a N64. Having in mind that the games uses as well Musyx for audio, the console shows most likely the best of what it could offer and proves that skilled programmers can overcome limitation of a machine beyond expectations!!!
