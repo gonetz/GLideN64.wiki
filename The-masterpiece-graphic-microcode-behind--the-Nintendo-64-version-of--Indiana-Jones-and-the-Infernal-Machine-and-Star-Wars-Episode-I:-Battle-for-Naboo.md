@@ -272,3 +272,29 @@ Only used in Battle of Naboo. It sets the OtherModes (along with immediate comma
 ### Command 0xBF 
 
 It is similar to the TRI1 command in F3DEX, except that texture coordinates and indices in the colors buffer provided as command’s parameters.
+
+Conclusion:
+
+With such an advanced microcode it is clear that not a lot of N64 games can compete graphically with Indiana Jones and Star Wars Episode I: Battle for Naboo.
+
+As pictures speak louder than words, here some stunning examples of the outstanding graphic exploit. 
+
+The lighting is absolutely splendid in Indiana Jones and the Infernal Machine.
+
+For instance at the start of level named Volcano, 12 lights are used at the same time!!
+
+![](https://user-images.githubusercontent.com/8987490/53646122-b3927380-3c3a-11e9-9753-076891265654.png)
+
+In another level called Palawan Temple, splendid point lights are displayed
+
+![](https://user-images.githubusercontent.com/8987490/53646188-dae94080-3c3a-11e9-817e-b3b7200c789a.png)
+
+Particles are used in many places without any slowdown in both Indiana Jones and the Infernal Machine and Star Wars Episode I: Battle for Naboo. One example, between many, would be the snow.
+
+![](https://user-images.githubusercontent.com/8987490/53646494-9ca05100-3c3b-11e9-98a7-4f0d1e521c17.png)
+ 
+![](https://user-images.githubusercontent.com/8987490/53646555-c194c400-3c3b-11e9-8eb5-7851f2d50c25.jpg)
+
+The terrain in Star Wars Episode I: Battle for Naboo is huge and without any fog.
+
+![](https://user-images.githubusercontent.com/8987490/53647019-e0478a80-3c3c-11e9-9d67-3f403edd1509.jpg)
