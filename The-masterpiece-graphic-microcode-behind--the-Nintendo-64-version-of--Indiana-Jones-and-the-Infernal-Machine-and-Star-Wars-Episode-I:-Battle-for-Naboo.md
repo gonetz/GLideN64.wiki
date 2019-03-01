@@ -297,7 +297,7 @@ Particles are used in many places without any slowdown in both Indiana Jones and
 
 The terrain in Star Wars Episode I: Battle for Naboo is huge and without any fog.
 
-![](https://user-images.githubusercontent.com/8987490/53647019-e0478a80-3c3c-11e9-9d67-3f403edd1509.jpg)
+![](https://user-images.githubusercontent.com/8987490/53647974-fe15ef00-3c3e-11e9-82d8-6138d38fa948.png)
 
 Some great explosions effects are often shown in Star Wars Episode I: Battle for Naboo
 
