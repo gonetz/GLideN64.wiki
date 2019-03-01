@@ -285,7 +285,7 @@ For instance at the start of level named Volcano, 12 lights are used at the same
 
 ![](https://user-images.githubusercontent.com/8987490/53646122-b3927380-3c3a-11e9-9753-076891265654.png)
 
-In another level called Palawan Temple, splendid point lights are displayed
+In another level called Palawan Temple, splendid point lights are displayed.
 
 ![](https://user-images.githubusercontent.com/8987490/53646188-dae94080-3c3a-11e9-817e-b3b7200c789a.png)
 
@@ -299,12 +299,12 @@ The terrain in Star Wars Episode I: Battle for Naboo is huge and without any fog
 
 ![](https://user-images.githubusercontent.com/8987490/53647974-fe15ef00-3c3e-11e9-82d8-6138d38fa948.png)
 
-Some great explosions effects are often shown in Star Wars Episode I: Battle for Naboo
+Some great explosions effects are often shown in Star Wars Episode I: Battle for Naboo.
 
 ![](https://user-images.githubusercontent.com/8987490/53647747-79c36c00-3c3e-11e9-9fbb-546b15724390.png)
 
-Splendid reflection mapping effects are sometimes used
+Splendid reflection mapping effects are sometimes used.
 
 ![](https://user-images.githubusercontent.com/8987490/53648174-885e5300-3c3f-11e9-9a04-faa0dab14e56.png)
 
-As you may see, both games are simply amazing for a N64. Having in mind that the games uses as well Musyx for audio, the console shows most likely the best of what it could offer and proves that skilled programmers can overcome limitation of a machine beyond expectations!!!
+As you may see, both games are simply amazing for a Nintendo 64. Having in mind that the games uses as well the Musyx audio microcode, the console has most likely shown with them the best of what it could offer. As well it proves that skilled programmers can overcome limitation of a machine far beyond expectations!!!
