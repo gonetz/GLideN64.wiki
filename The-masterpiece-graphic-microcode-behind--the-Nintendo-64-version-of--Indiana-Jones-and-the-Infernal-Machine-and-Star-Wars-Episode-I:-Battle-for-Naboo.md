@@ -291,7 +291,7 @@ In another level called Palawan Temple, splendid point lights are displayed
 
 Particles are used in many places without any slowdown in both Indiana Jones and the Infernal Machine and Star Wars Episode I: Battle for Naboo. One example, between many, would be the snow.
 
-![](https://user-images.githubusercontent.com/8987490/53646494-9ca05100-3c3b-11e9-98a7-4f0d1e521c17.png)
+![](https://user-images.githubusercontent.com/8987490/53647839-aa0b0a80-3c3e-11e9-86af-93e52ca222df.png)
  
 ![](https://user-images.githubusercontent.com/8987490/53647249-6b288500-3c3d-11e9-8267-49f93c491f1e.png)
 
