@@ -202,7 +202,7 @@ Such a sub-command is a mere flag used by sub-command 0x0F to switch it between 
 
 _0x0F (4 or 16 words)_
 
-0x05XXXXXX 
+0x05XXXXXX     
 0xXXXXXX0F
 
 Such a sub-command is used to set parameters for sub-command 0x09 and 0x0C. There is a short and long version, activated by the above sub-command.
