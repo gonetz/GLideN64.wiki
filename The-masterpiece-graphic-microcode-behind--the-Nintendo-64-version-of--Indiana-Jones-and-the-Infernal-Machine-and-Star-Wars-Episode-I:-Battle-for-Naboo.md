@@ -170,7 +170,7 @@ _0x18 (2 words)_
 0x05XXXXXX   
 0xXXXXXX18
 
-This sub-command transforms selected vertices byModelview matrix (0x010E403F) and store them into a vertex buffer.
+This sub-command transforms selected vertices by Modelview matrix (0x010E403F) and store them into a vertex buffer.
 
 _0x27 (6 words)_
 
