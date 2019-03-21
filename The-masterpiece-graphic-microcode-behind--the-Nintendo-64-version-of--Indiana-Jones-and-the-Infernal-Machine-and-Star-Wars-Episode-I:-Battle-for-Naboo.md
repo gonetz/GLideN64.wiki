@@ -227,7 +227,7 @@ This command is the same than gSPDisplayList command in F3DEX.
 
 This command is the same than gSPBranchList command in F3DEX.
 
-### Command 0xB4
+### Command 0xB4 (8 words)
 
 It is similar to the TRI2 command in F3DEX, except that texture coordinates and indices in the colors buffer provided as command’s parameters.
 
