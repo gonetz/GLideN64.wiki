@@ -227,7 +227,7 @@ This command is the same than gSPDisplayList command in F3DEX.
 
 This command is the same than gSPBranchList command in F3DEX.
 
-### Command 0xB4 _(8 words)_
+### Command 0xB4 _(4 or 8 words)_
 
 It is similar to the TRI2 command in F3DEX, except that texture coordinates and indices in the colors buffer provided as command’s parameters.
 
@@ -271,7 +271,7 @@ Only used in Battle of Naboo. It sets the OtherModes for the triangles used by t
 
 Only used in Battle of Naboo. It sets the OtherModes (along with immediate command 0xBD) and texture coordinates for each triangle generating the ground. In conjunction with parameters set by sub-commands 0x05 -0x09 and 0x0C, it can also generate such triangles (up to 32 of them).
 
-### Command 0xBF 
+### Command 0xBF _(4 or 8 words)_
 
 It is similar to the TRI1 command in F3DEX, except that texture coordinates and indices in the colors buffer provided as command’s parameters.
 
