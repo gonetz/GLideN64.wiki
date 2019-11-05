@@ -27,14 +27,13 @@ GLideNUI uses static build of QT libraries. You may build them from sources (rig
 ### Lazy way:
 
 * Download archive with static QT build.
-   * x86
-
+   * x86 <br/>
     Visual Studio 2013 [qt-5_7_1-x86-msvc2013-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2T2lzNHVDd2ZIWmc)  
     Visual Studio 2015 [qt-5_7_1-x86-msvc2015-static.7z](https://drive.google.com/open?id=0B0YqMPjGo3B2OUV6Q0dxT184d28)  
     Visual Studio 2017 [qt-5_7_1-x86-msvc2017-static.7z](https://drive.google.com/open?id=19DtIm6zPBS-7zDD7HEOKcownrVaehrxD)
-   * x86_64
-
-    Visual Studio 2017 [qt-5_7_1-x64-msvc2017-static.7z](https://drive.google.com/open?id=1PkEsT9ZX3wXxd7-430vyFrEwk-I8-TCc)
+   * x64 <br/>
+    Visual Studio 2017 [qt-5_7_1-x64-msvc2017-static.7z](https://drive.google.com/open?id=1iB5evYUSIfq4cnnYae0QkUApAhUMk4rq) <br/>
+    Visual Studio 2019 [qt-5_7_1-x64-msvc2019-static.7z](https://drive.google.com/open?id=1Stuha9Tt7ZaPDLOHyEwZimLnz9cxtRAN)
 * Unpack it somewhere, for example to C:\QT. You should get C:\QT\qt-5_7_1-x86-msvc2013-static, C:\QT\qt-5_7_1-x86-msvc2015-static or C:\QT\qt-5_7_1-x86-msvc2017-static after unpack
 * Go to [Setup Visual Studio to work with QT](#setup-visual-studio-to-work-with-qt)
 
