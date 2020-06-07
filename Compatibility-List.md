@@ -1,6 +1,6 @@
-# TOTAL GAMES: 406
+# TOTAL GAMES: 400
 
-# PERFECT (406 - 100%)
+# PERFECT (400 - 100%)
 1. 007 - The World Is Not Enough
 1. 1080 Snowboarding
 1. 40 Winks
@@ -9,7 +9,6 @@
 1. 64 Oozumou
 1. 64 Oozumou 2
 1. 64 Trump Collection - Alice no Wakuwaku Trump World
-1. Action Replay Pro 64 / GameShark Pro
 1. AeroFighters Assault / Sonic Wings Assault
 1. AeroGauge
 1. AI Shougi 3
@@ -118,7 +117,6 @@
 1. Fushigi no Dungeon - Fuurai no Shiren 2 - Oni Shuurai! Shiren Jou!
 1. F-Zero X / F-Zero X - Weilai Saiche
 1. G.A.S.P!! Fighters' NEXTream / Deadly Arts
-1. GameBooster 64
 1. Gauntlet Legends
 1. Getter Love!! - Cho Renai Party Game Tanjou
 1. Gex 3 - Deep Cover Gecko
@@ -130,7 +128,6 @@
 1. GoldenEye 007
 1. GT 64 - Championship Edition / City-Tour GP - Zen-Nihon GT Senshuken
 1. Hamster Monogatari 64
-1. Harukanaru Augusta - Masters '98
 1. Harvest Moon 64 / Bokujou Monogatari 2
 1. Heiwa Pachinko World 64
 1. Hercules - The Legendary Journeys
@@ -149,7 +146,6 @@
 1. International Superstar Soccer 64 / Jikkyou World Soccer 3 / Ronaldinho's Soccer 64
 1. International Superstar Soccer '98 / Jikkyou World Soccer - World Cup France '98
 1. International Track & Field - Summer Games / International Track & Field 2000 / Ganbare! Nippon! Olympics 2000
-1. iQue Club
 1. Itoi Shigesato no Bass Tsuri No. 1 Kettei Ban!
 1. J.League Dynamite Soccer 64
 1. J.League Eleven Beat 1997
@@ -177,8 +173,7 @@
 1. Kobe Bryant in NBA Courtside
 1. Last Legion UX
 1. Legend of Zelda, The - Majora's Mask / Zelda no Densetsu - Mujura no Kamen
-1. Legend of Zelda, The - Ocarina of Time - Master Quest / Zelda no Densetsu - Toki no Ocarina GC Ura
-1. Legend of Zelda, The - Ocarina of Time / Zelda no Densetsu - Toki no Ocarina / Zelda Chuanshuo Shiguang Zhi Di
+1. Legend of Zelda, The - Ocarina of Time / Zelda no Densetsu - Toki no Ocarina / Zelda Chuanshuo Shiguang Zhi Di / Legend of Zelda, The - Ocarina of Time - Master Quest / Zelda no Densetsu - Toki no Ocarina GC Ura
 1. LEGO Racers
 1. Lode Runner 3-D
 1. Lylatwars / Star Fox 64 / Lylat Wars / Xingji Huohu
@@ -380,7 +375,7 @@
 1. Virtual Pro Wrestling 2 - Oudou Keishou
 1. Virtual Pro Wrestling 64
 1. V-Rally Edition 99
-1. Waialae Country Club - True Golf Classics
+1. Waialae Country Club - True Golf Classics / Harukanaru Augusta - Masters '98
 1. War Gods
 1. Wave Race 64 - Kawasaki Jet Ski / Shuishang Motuo
 1. Wayne Gretzky's 3D Hockey
@@ -403,7 +398,6 @@
 1. WWF War Zone
 1. WWF WrestleMania 2000
 1. Xena - Warrior Princess - The Talisman of Fate
-1. Xplorer 64
 1. Yakouchuu II - Satsujin Kouro
 1. Yoshi's Story / Yoshi Story / Yaoxi Gushi
 1. Zool - Majuu Tsukai Densetsu
