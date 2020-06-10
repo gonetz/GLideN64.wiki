@@ -1,6 +1,6 @@
 # TOTAL GAMES: 400
 
-# PERFECT (400 - 100%)
+# ***** PERFECT (400 - 100%)
 1. 007 - The World Is Not Enough
 1. 1080 Snowboarding
 1. 40 Winks
@@ -402,10 +402,10 @@
 1. Yoshi's Story / Yoshi Story / Yaoxi Gushi
 1. Zool - Majuu Tsukai Densetsu
 
-# PLAYABLE (0 - 0%)
+# **** PLAYABLE (0 - 0%)
 
-# STARTS (0 - 0%)
+# *** STARTS (0 - 0%)
 
-# INTRO/MENU (0 - 0%)
+# ** INTRO/MENU (0 - 0%)
 
-# BROKEN (0 - 0%)
+# * BROKEN (0 - 0%)
