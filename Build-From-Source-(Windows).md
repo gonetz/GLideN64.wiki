@@ -20,7 +20,7 @@
 
 ## To build the CLI version of mupen64plus:
 * All necessary libs are already in the project
-* Open solution file form Visual Studio: `projects\msvc\GLideN64.sln`
+* Open solution file from Visual Studio: `projects\msvc\GLideN64.sln`
 * To build the debug version select configuration _"Debug_mupenplus"_
 * To build the release version select configuration _"Release_mupenplus"_
 * Select platform. _Win32_ or _x86_ for 32-bit emulators, _x64_ for 64-bit ones
@@ -28,7 +28,7 @@
 * After a successful build, the resulting files will be copied to the folders set in the environment variables
 
 ## To build the WTL version of zilmar spec:
-* Open solution file form Visual Studio: `projects\msvc\GLideN64.sln`
+* Open solution file from Visual Studio: `projects\msvc\GLideN64.sln`
 * To build the debug version select configuration _"Debug_wtl"_
 * To build the release version select configuration _"Release_wtl"_
 * Select platform. _Win32_ or _x86_ for 32-bit emulators, _x64_ for 64-bit ones
@@ -63,8 +63,8 @@ GLideNUI uses static build of QT libraries. You may build them from sources (rig
 **Build steps:**
 * Download QT sources from here: [https://download.qt.io/archive/qt](https://download.qt.io/archive/qt)
 I recommend to use QT version 5.7.1 atm. This version is not newest one, but GLideN64 has simple GUI and does not use fancy features. Instruction below corresponds to 5.7.1 Different version may require different steps
-* Unpack downloaded archive somewhere, for example C:\QT\qt-everywhere-opensource-src
-* Go to C:\QT\qt-everywhere-opensource-src\qtbase\mkspecs\common folder. In that folder find file msvc-desktop.conf. Open it in any text editor and replace all occurrences of "-MD" by "-MT", case sensitive
+* Unpack downloaded archive somewhere, for example `C:\QT\qt-everywhere-opensource-src`
+* Go to `C:\QT\qt-everywhere-opensource-src\qtbase\mkspecs\common` folder. In that folder find file `msvc-desktop.conf`. Open it in any text editor and replace all occurrences of "-MD" by "-MT", case sensitive
 **Important:** If you use Visual Studio **2013**, find in this file line
 `MAKEFILE_GENERATOR = MSVC.NET`
 and remove it.  
@@ -86,17 +86,17 @@ Build will take time. Wait...
 ### Setup Visual Studio to work with QT
 
 * You need QT add-in for Visual Studio
-For Visual Studio 2013 download the add-in from [download page](http://www.qt.io/download-open-source/#section-2). Install
+For Visual Studio 2013 download the add-in from [download page](https://wiki.qt.io/Visual_Studio_Add-in). Install
 For Visual Studio 2015 or newer, open _Tools > Extensions and Updates > Online_. Search for QT. Install QT Visual Studio tools
 * Restart Visual Studio
-* Open solution file form Visual Studio: `projects\msvc\GLideN64.sln`
+* Open solution file from Visual Studio: `projects\msvc\GLideN64.sln`
 * Open QT5 - QTOptions dialog and add path to your QT build
 * Right click on GLideN64 solution and select Change Solution QT version. Select your build
-* Select "Debug" or "Release" configuration
+* Select _"Debug"_ or _"Release"_ configuration
 * Build GLideNUI project
 
 ## To build the Qt version of zilmar spec:
-* Open solution file form Visual Studio: `projects\msvc\GLideN64.sln`
+* Open solution file from Visual Studio: `projects\msvc\GLideN64.sln`
 * To build the debug version select configuration _"Debug_qt"_
 * To build the release version select configuration _"Release_qt"_
 * Select platform. _Win32_ or _x86_ for 32-bit emulators, _x64_ for 64-bit ones
