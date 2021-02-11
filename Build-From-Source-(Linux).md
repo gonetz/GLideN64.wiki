@@ -60,16 +60,24 @@ export MYUSERSPACE="../../../my/my_user/folder"
 mkdir -p "$MYUSERSPACE/lib"
 cp ini/path/*.ini "$MYUSERSPACE/lib"
 cp plugin/path/*GlideN*.so "$MYUSERSPACE/lib"
+cp ../../../mupen/64/plus/path/m64p/lib/libmupen*so* "$MYUSERSPACE"
+cp ../../../mupen/64/plus/path/m64p/lib/mupen64plus/mupen*.so "$MYUSERSPACE/lib"
 export SEMIPORTABLE="--corelib $MYUSERSPACE/libmupen64plus.so.2.0.0 --plugindir $MYUSERSPACE/lib --datadir $MYUSERSPACE/lib"
 mupen64plus $SEMIPORTABLE --gfx mupen64plus-video-GLideN64.so ../rute/rom.bin
 
 mkdir -p "$MYUSERSPACE/conf" "$MYUSERSPACE/save" "$MYUSERSPACE/ss"
 export PORTABLE="$SEMIPORTABLE --configdir $MYUSERSPACE/conf --savestate $MYUSERSPACE/save --sshotdir $MYUSERSPACE/ss"
-cp ../../../mupen/64/plus/path/mupen64plus "$MYUSERSPACE"
+cp ../../../mupen/64/plus/path/m64p/bin/mupen64plus "$MYUSERSPACE"
 $MYUSERSPACE/./mupen64plus $PORTABLE --gfx mupen64plus-video-GLideN64.so ../rute/rom.bin
 
-echo "\$MYUSERSPACE/./mupen64plus \$PORTABLE --gfx mupen64plus-video-GLideN64.so \"\${@}\"" > "$MYUSERSPACE/ugly_script"
 cd $MYUSERSPACE
+echo "#!/bin/bash" > ugly_script
+echo "set -e" >> ugly_script
+echo "" >> ugly_script
+echo "ORIG=\`dirname \"\$0\"\`" >> ugly_script
+echo "PORTABLE=\"--corelib \$ORIG/libmupen64plus.so.2.0.0 --plugindir \$ORIG/lib --datadir \$ORIG/lib --configdir \$ORIG/conf --savestate \$ORIG/save --sshotdir \$ORIG/ss\"" >> ugly_script
+echo "" >> ugly_script
+echo "\$ORIG/./mupen64plus \$PORTABLE --gfx mupen64plus-video-GLideN64.so \"\${@}\"" >> ugly_script
 chmod 755 ugly_script
 
 export FTW=--set Video-GLideN64
@@ -78,11 +86,13 @@ export FUU=bla/bla/bla/rute/rom.bin
 
 export PATH=$MYUSERSPACE:$PATH
 export CROP=$FTW[EnableOverscan]=True $FTW[OverscanNtscLeft]=15 $FTW[OverscanNtscRight]=15 $FTW[OverscanNtscTop]=9 $FTW[OverscanNtscBottom]=11
-ugly_script $FTW[UseNativeResolutionFactor]=4 $FTW[EnableDitheringPattern]=True $FTW[EnableHiresNoiseDithering]=True $FTW[DitheringQuantization]=True $FTW[RDRAMImageDitheringMode]=1 $FTW[EnableCopyColorFromRDRAM]=True $CROP "$FUU"
+export SDITHER=$FTW[UseNativeResolutionFactor]=4 $FTW[EnableDitheringPattern]=True $FTW[EnableHiresNoiseDithering]=True $FTW[DitheringQuantization]=True $FTW[RDRAMImageDitheringMode]=1 $FTW[EnableCopyColorFromRDRAM]=True
+
+ugly_script $SDITHER $CROP "$FUU"
 ```
 
 Done :)
 
 ### For humans?
 
-Text editors (doubtful...), frontends and multi-system emulators
+Text editors (doubtful), frontends and multi-system emulators
