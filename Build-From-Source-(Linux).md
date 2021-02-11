@@ -52,46 +52,41 @@ grep -i option ../../src/CMakeLists.txt
 find ../../* | grep CMake
 ```
 
-## Examples of use...
+## System installation
 ```
-mupen64plus --gfx mupen64plus-video-GLideN64.so ../rute/rom.bin
+cd plugin/Release
+chmod 644 *.so
+cp mupen64plus-video-GLideN64.so /usr/local/lib/mupen64plus
+cp ../../../../ini/GLideN64.custom.ini /usr/local/share/mupen64plus
+```
+**Note:** You will need root privileges to copy to a system path. Use su or sudo to write with root privileges. Some distros will also need to manually run `ldconfig` to load the new installed libraries into the system cache without using the package managers.
 
-export MYUSERSPACE="../../../my/my_user/folder"
-mkdir -p "$MYUSERSPACE/lib"
-cp ini/path/*.ini "$MYUSERSPACE/lib"
-cp plugin/path/*GlideN*.so "$MYUSERSPACE/lib"
-cp ../../../mupen/64/plus/path/m64p/lib/libmupen*so* "$MYUSERSPACE"
-cp ../../../mupen/64/plus/path/m64p/lib/mupen64plus/mupen*.so "$MYUSERSPACE/lib"
-export SEMIPORTABLE="--corelib $MYUSERSPACE/libmupen64plus.so.2.0.0 --plugindir $MYUSERSPACE/lib --datadir $MYUSERSPACE/lib"
-mupen64plus $SEMIPORTABLE --gfx mupen64plus-video-GLideN64.so ../rute/rom.bin
+## Examples of use
+### Normal
+`mupen64plus --gfx mupen64plus-video-GLideN64.so ../rute/rom.bin`
 
-mkdir -p "$MYUSERSPACE/conf" "$MYUSERSPACE/save" "$MYUSERSPACE/ss"
-export PORTABLE="$SEMIPORTABLE --configdir $MYUSERSPACE/conf --savestate $MYUSERSPACE/save --sshotdir $MYUSERSPACE/ss"
-cp ../../../mupen/64/plus/path/m64p/bin/mupen64plus "$MYUSERSPACE"
-$MYUSERSPACE/./mupen64plus $PORTABLE --gfx mupen64plus-video-GLideN64.so ../rute/rom.bin
+### Scripted
+```
+echo "#!/bin/bash" > m64p_script
+echo "set -e" >> m64p_script
+echo "mupen64plus --gfx mupen64plus-video-GLideN64.so \"\${@}\"" >> m64p_script
+chmod 755 m64p_script
 
-cd $MYUSERSPACE
-echo "#!/bin/bash" > ugly_script
-echo "set -e" >> ugly_script
-echo "" >> ugly_script
-echo "ORIG=\`dirname \"\$0\"\`" >> ugly_script
-echo "PORTABLE=\"--corelib \$ORIG/libmupen64plus.so.2.0.0 --plugindir \$ORIG/lib --datadir \$ORIG/lib --configdir \$ORIG/conf --savestate \$ORIG/save --sshotdir \$ORIG/ss\"" >> ugly_script
-echo "" >> ugly_script
-echo "\$ORIG/./mupen64plus \$PORTABLE --gfx mupen64plus-video-GLideN64.so \"\${@}\"" >> ugly_script
-chmod 755 ugly_script
+./m64p_script ../rute/rom.bin
+```
 
+### More stuff...
+```
 export FTW="--set Video-GLideN64"
-export FUU="bla/bla/bla/rute/rom.bin"
-./ugly_script --windowed --resolution 960x720 $FTW[bilinearMode]=False $FTW[EnableClipping]=False $FTW[EnableNativeResTexrects]=1 $FTW[EnableCopyColorToRDRAM]=1 $FTW[EnableCopyColorFromRDRAM]=False "$FUU"
+./m64p_script --windowed --resolution 960x720 $FTW[bilinearMode]=False $FTW[EnableClipping]=False $FTW[EnableNativeResTexrects]=1 $FTW[EnableCopyColorToRDRAM]=1 $FTW[EnableCopyColorFromRDRAM]=False ../rute/rom.bin
 
+export MYUSERSPACE=$(pwd)
 export PATH="$MYUSERSPACE:$PATH"
-export CROP="$FTW[EnableOverscan]=True $FTW[OverscanNtscLeft]=15 $FTW[OverscanNtscRight]=15 $FTW[OverscanNtscTop]=9 $FTW[OverscanNtscBottom]=11"
-export SDITHER="$FTW[UseNativeResolutionFactor]=4 $FTW[EnableDitheringPattern]=True $FTW[EnableHiresNoiseDithering]=True $FTW[DitheringQuantization]=True $FTW[RDRAMImageDitheringMode]=1 $FTW[EnableCopyColorFromRDRAM]=True"
+export MYCROP="$FTW[EnableOverscan]=True $FTW[OverscanNtscLeft]=15 $FTW[OverscanNtscRight]=15 $FTW[OverscanNtscTop]=9 $FTW[OverscanNtscBottom]=11"
+export MYDITHER="$FTW[UseNativeResolutionFactor]=4 $FTW[EnableDitheringPattern]=True $FTW[EnableHiresNoiseDithering]=True $FTW[DitheringQuantization]=True $FTW[RDRAMImageDitheringMode]=1 $FTW[EnableCopyColorFromRDRAM]=True"
 
-ugly_script $SDITHER $CROP "$FUU"
+m64p_script $MYDITHER $MYCROP ../rute/rom.bin
 ```
-
-Done :)
 
 ### For humans?
 
