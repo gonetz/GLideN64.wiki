@@ -10,7 +10,7 @@ I can only list the Fedora and Ubuntu packages names, but a quick search on the 
 `git` `gcc` `gcc-c++` `cmake` `libstdc++-static` `libX11-devel` `mesa-libGL-devel` `freetype-devel`
 
 ### Ubuntu
-`git` `gcc` `g++` `cmake` `build-essential` `libpthread-stubs0-dev` `libx11-dev` `libfreetype6-dev` `zlib1g-dev` `libpng16-dev`
+`git` `gcc` `g++` `cmake` `build-essential` `libpthread-stubs0-dev` `libgl1-mesa-dev` `libx11-dev` `libfreetype6-dev` `zlib1g-dev` `libpng16-dev`
 
 **Search examples for APT**
 ```
@@ -80,13 +80,13 @@ echo "" >> ugly_script
 echo "\$ORIG/./mupen64plus \$PORTABLE --gfx mupen64plus-video-GLideN64.so \"\${@}\"" >> ugly_script
 chmod 755 ugly_script
 
-export FTW=--set Video-GLideN64
-export FUU=bla/bla/bla/rute/rom.bin
+export FTW="--set Video-GLideN64"
+export FUU="bla/bla/bla/rute/rom.bin"
 ./ugly_script --windowed --resolution 960x720 $FTW[bilinearMode]=False $FTW[EnableClipping]=False $FTW[EnableNativeResTexrects]=1 $FTW[EnableCopyColorToRDRAM]=1 $FTW[EnableCopyColorFromRDRAM]=False "$FUU"
 
-export PATH=$MYUSERSPACE:$PATH
-export CROP=$FTW[EnableOverscan]=True $FTW[OverscanNtscLeft]=15 $FTW[OverscanNtscRight]=15 $FTW[OverscanNtscTop]=9 $FTW[OverscanNtscBottom]=11
-export SDITHER=$FTW[UseNativeResolutionFactor]=4 $FTW[EnableDitheringPattern]=True $FTW[EnableHiresNoiseDithering]=True $FTW[DitheringQuantization]=True $FTW[RDRAMImageDitheringMode]=1 $FTW[EnableCopyColorFromRDRAM]=True
+export PATH="$MYUSERSPACE:$PATH"
+export CROP="$FTW[EnableOverscan]=True $FTW[OverscanNtscLeft]=15 $FTW[OverscanNtscRight]=15 $FTW[OverscanNtscTop]=9 $FTW[OverscanNtscBottom]=11"
+export SDITHER="$FTW[UseNativeResolutionFactor]=4 $FTW[EnableDitheringPattern]=True $FTW[EnableHiresNoiseDithering]=True $FTW[DitheringQuantization]=True $FTW[RDRAMImageDitheringMode]=1 $FTW[EnableCopyColorFromRDRAM]=True"
 
 ugly_script $SDITHER $CROP "$FUU"
 ```
