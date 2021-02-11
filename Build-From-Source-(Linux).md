@@ -1,67 +1,88 @@
 # **Building From Source (Linux)**
 
 ## Overview
-
-This is a quick guide on how to successfully build GLideN64 on Linux. As long as you have an understanding of basic terminal commands and you are familiar with your distros package manager you should be all set!
+This is a quick guide on how to successfully build GLideN64 on "Linux". As long as you have an understanding of basic terminal commands and you are familiar with your distros package manager you should be all set!
 
 ## Dependencies
-I can only list the Fedora package names but a quick search on the net should be able to the equivalent packages on your distro. If someone could update the wiki to add Ubuntu dependencies it would be appreciated :)
+I can only list the Fedora and Ubuntu packages names, but a quick search on the net or the package manager should be able to point out the equivalent packages in your distro. Take names as approximations, not literal names.
+
 ### Fedora
-gcc
-gcc-c++
-cmake
-libstdc++-static
-libX11-devel
-mesa-libGL-devel
-freetype-devel
+`git` `gcc` `gcc-c++` `cmake` `libstdc++-static` `libX11-devel` `mesa-libGL-devel` `freetype-devel`
 
 ### Ubuntu
-sudo apt-get install gcc g++ cmake libgl1-mesa-dev libfreetype6-dev libmupen64plus-dev zlib1g-dev
+`git` `gcc` `g++` `cmake` `build-essential` `libpthread-stubs0-dev` `libx11-dev` `libfreetype6-dev` `zlib1g-dev` `libpng16-dev`
 
-Ubuntu 14 and older: you will need to compile libpng 1.4.xx from source too, since Ubuntu uses an old version of this library (1.2.xx). Take a look at [issue #461](https://github.com/gonetz/GLideN64/issues/461) for more details.
+**Search examples for APT**
+```
+apt-cache search libfreetype | grep -i dev
+apt-cache search libpng | grep -i dev
+apt list -a libx11-dev
+apt show -a libgl1-mesa-dev
+```
 
-## Initial Setup
-At the moment the sources are only available in the binary zip file. Download and extract to a location of your choice.
+## Build in a nutshell
+```
+git clone https://github.com/gonetz/GLideN64.git
+cd GLideN64/src
+./getRevision.sh
+cd ../projects/cmake
+cmake -DMUPENPLUSAPI=On ../../src/
+make
+cd plugin/Release
+chmod 644 *.so
+cp *.so "your/emu/libs"
+cp ../../../../ini/GLideN64.custom.ini "your/emu/libs"
+```
 
-Open Terminal and change the directory to the folder containing "getRevision.sh" (Typically in the "src" folder).
+### Variant steps
+```
+cd ../projects/cmake
+rm -rf ../../src/GLideNHQ/inc
+export CC=clang-8
+export CXX=clang++-8
+cmake -DUSE_SYSTEM_LIBS=On -DVEC4_OPT=On -DCRC_OPT=On -DMUPENPLUSAPI=On ../../src/
+make -j4
+cd plugin/Release
+```
 
-Run the following commands (might need root permissions use either su or sudo):
+### Buffet?
+```
+cat Readme.txt
+grep -i option ../../src/CMakeLists.txt
+find ../../* | grep CMake
+```
 
-**chmod +x getRevision.sh**  
-**./getRevision.sh**  
+## Examples of use...
+```
+mupen64plus --gfx mupen64plus-video-GLideN64.so ../rute/rom.bin
 
-_Note:The step above might fail because we did not get the files from a git repository. There is no easy solution to this other than to manually create a Revision.h file in the /src directory containing #define PLUGIN_REVISION "1". This should be resolved in the future._
+export MYUSERSPACE="../../../my/my_user/folder"
+mkdir -p "$MYUSERSPACE/lib"
+cp ini/path/*.ini "$MYUSERSPACE/lib"
+cp plugin/path/*GlideN*.so "$MYUSERSPACE/lib"
+export SEMIPORTABLE="--corelib $MYUSERSPACE/libmupen64plus.so.2.0.0 --plugindir $MYUSERSPACE/lib --datadir $MYUSERSPACE/lib"
+mupen64plus $SEMIPORTABLE --gfx mupen64plus-video-GLideN64.so ../rute/rom.bin
 
-**mkdir build**  
-**cd build**  
+mkdir -p "$MYUSERSPACE/conf" "$MYUSERSPACE/save" "$MYUSERSPACE/ss"
+export PORTABLE="$SEMIPORTABLE --configdir $MYUSERSPACE/conf --savestate $MYUSERSPACE/save --sshotdir $MYUSERSPACE/ss"
+cp ../../../mupen/64/plus/path/mupen64plus "$MYUSERSPACE"
+$MYUSERSPACE/./mupen64plus $PORTABLE --gfx mupen64plus-video-GLideN64.so ../rute/rom.bin
 
-## Build
-First we need to generate the makefile. Run the following command:
+echo "\$MYUSERSPACE/./mupen64plus \$PORTABLE --gfx mupen64plus-video-GLideN64.so \"\${@}\"" > "$MYUSERSPACE/ugly_script"
+cd $MYUSERSPACE
+chmod 755 ugly_script
 
-**cmake -DMUPENPLUSAPI=On ..**  
+export FTW=--set Video-GLideN64
+export FUU=bla/bla/bla/rute/rom.bin
+./ugly_script --windowed --resolution 960x720 $FTW[bilinearMode]=False $FTW[EnableClipping]=False $FTW[EnableNativeResTexrects]=1 $FTW[EnableCopyColorToRDRAM]=1 $FTW[EnableCopyColorFromRDRAM]=False "$FUU"
 
-Assuming there are no Dependency errors this should generate a Makefile in the build folder we created earlier.
-
-## Make
-The final stage. All that we have to do now is compile it. Run the following command:
-
-**make**
-
-_Note: If you have a quad core processor you can use **make -j5** to speed up the process but this can make debugging build errors more difficult._
-
-If all goes well the compile should complete with no errors and a plugin folder will be created in the build folder we created at the start.
-
-## Usage
-
-Given that this is a linux guide I am going to assume that you are using mupen64plus. Run the following commands to copy the plugin to the correct directory:
-
-**cd plugin/Release**  
-**cp mupen64plus-video-GLideN64.so  /usr/local/lib/mupen64plus**
-
-_Note: You will need root permisions for the copy command. Use su on Fedora and sudo on Ubuntu._
-
-When you launch mupen64plus from the command line use the following command:
-
-**mupen64plus --gfx mupen64plus-video-GLideN64.so rom.ext**
+export PATH=$MYUSERSPACE:$PATH
+export CROP=$FTW[EnableOverscan]=True $FTW[OverscanNtscLeft]=15 $FTW[OverscanNtscRight]=15 $FTW[OverscanNtscTop]=9 $FTW[OverscanNtscBottom]=11
+ugly_script $FTW[UseNativeResolutionFactor]=4 $FTW[EnableDitheringPattern]=True $FTW[EnableHiresNoiseDithering]=True $FTW[DitheringQuantization]=True $FTW[RDRAMImageDitheringMode]=1 $FTW[EnableCopyColorFromRDRAM]=True $CROP "$FUU"
+```
 
 Done :)
+
+### For humans?
+
+Text editors (doubtful...), frontends and multi-system emulators
