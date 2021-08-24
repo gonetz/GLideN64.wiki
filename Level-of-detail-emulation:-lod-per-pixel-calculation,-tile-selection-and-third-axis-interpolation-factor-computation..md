@@ -21,14 +21,14 @@ mediump float max_lod = pow(2.0, float(uMaxTile)) - 1.0 / 32.0;
 mediump float lod_clamp = min(max(lod, min_lod), max_lod);
 ```
 
-Finally, this logarithm is split into its integral and fractional parts. A high-level approach could simply go
+Finally, this logarithm is split into its integral and fractional parts. A high-level approach could simply go,
 ```
 mediump float lod_log = log2(lod_clamp);
 mediump int lod_tile = int(lod_log);
 mediump float lod_frac = frac(lod_log);
 ```
 
-While GLSL offers functions like `log2()`, the N64 was unable to compute the this logarithm. Its integral part raised no issues as it means checking the position in which the most significant bit of the value is, so the value above can be used. The fractional part, on the other hand, had to be approximated.
+While GLSL offers functions like `log2()`, the N64 was unable to compute the this logarithm. Its integral part posed no issues as it means checking the position in which the most significant bit of the value is, so the value above can be used. The fractional part, on the other hand, had to be approximated.
 
 ### Minification
 
