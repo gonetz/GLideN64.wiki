@@ -13,7 +13,7 @@ mediump float lod = max(max(dx.x, dx.y), max(dy.x, dy.y));
 
 ## Base tile index and interpolation factor.
 
-The lod just calculated roughly indicates how many texels correspond to each screen pixel. Since each mip-map is usually half the size of the previous texture, the base-two logarithm will show the desired tile index. However, this process reveals two difficulities: what to do if the logarithm is negative (magnification) or bigger than the existing tile indices? These can be avoided by clamping the lod between a minimum value of `1` and `2^max_tile - eps`, where `eps` represents the smallest possible value in fixed point format. When magnifying, it is possible to extrapolate using the two most detailed textures or use a detail texture. This cases will be discussed later.
+The lod just calculated roughly indicates how many texels correspond to each screen pixel. Since each mip-map is usually half the size of the previous texture, the base-two logarithm will show the desired tile index. However, this process reveals two difficulities: what to do if the logarithm is negative (magnification) or bigger than the existing tile indices? These can be avoided by clamping the lod between a minimum value of `1` and maximum value of `2^max_tile - eps`, where `eps` represents the smallest possible value in fixed point format. When magnifying, it is possible to extrapolate using the two most detailed textures or use a detail texture. This cases will be discussed later.
 
 ```
 mediump float min_lod = 1.0;
@@ -25,14 +25,14 @@ Finally, this logarithm is split into its integral and fractional parts. A high-
 ```
 mediump float lod_log = log2(lod_clamp);
 mediump int lod_tile = int(lod_log);
-mediump float lod_frac = frac(lod_log);
+mediump float lod_frac = fract(lod_log);
 ```
 
 While GLSL offers functions like `log2()`, the N64 was unable to compute the this logarithm. Its integral part posed no issues as it means checking the position in which the most significant bit of the value is, so the value above can be used. The fractional part, on the other hand, had to be approximated.
 
 ### Minification
 
-When minifying (`lod>=1`), a linear approximation is used.
+When minifying (`lod>=1`), the fractional part is linearly interpolated between the lower and upper powers of two.
 ```
 lod_frac = (lod - 2^lod_tile) / (2^(lod_tile + 1) - 2^(lod_tile))
 ```
