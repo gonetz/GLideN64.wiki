@@ -71,12 +71,14 @@ lod = min(max(lod, lod_min), lod_max) = min(max(lod, 1), 1-eps) = 1-eps
 
 Therefore, magnification can also occur in this case, so it must be considered. 
 
+### Current implementation
+
 The minimum level of detail can be modified as,
 ```
 mediump float min_lod = uTextureDetail != 0 ? uMinLod : 1.0;
 ``` 
 
-The last steps can be summed up in,
+The steps mentioned above can be summed up in,
 ```
 lowp int lod_tile = clamp(int(log2(lod_clamp)), 0 , max_tile);
 lowp int tile0 = 0;					
@@ -99,4 +101,6 @@ if (uTextureDetail == 1 || lod_clamp >= 1.0) {
 }							
 ```
 
-Finally, this values are sent to the texture engine and color combiner to fetch texels from the appropiate level and perform the third axis interpolation respectively.
+## The aftermath
+
+At last, this values are sent to the texture engine and color combiner to fetch texels from the appropiate level and perform the third axis interpolation respectively.
