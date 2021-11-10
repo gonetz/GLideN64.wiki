@@ -2,7 +2,7 @@
 
 ## Prerequisites:
 * Minimal supported OS version : Windows 7 32-bit
-* MS Visual Studio 2013 or newer. MS Visual Studio 2015 or 2017 recommended
+* MS Visual Studio 2017 or newer
 * [Git for Windows](https://git-scm.com/download/win), download and install. Open Git Bash console in your workspace folder, to clone type:
   > `git clone https://github.com/gonetz/GLideN64.git`
 * Advanced users who prefer to use CMD, [this way](#optional-batch-script)
@@ -75,9 +75,8 @@ Build will take time. Wait...
 
 ### Setup Visual Studio to work with QT
 
-* You need QT add-in for Visual Studio
-For Visual Studio 2013 download the add-in from [download page](https://wiki.qt.io/Visual_Studio_Add-in). Install
-For Visual Studio 2015 or newer, open _Tools > Extensions and Updates > Online_. Search for QT. Install QT Visual Studio tools
+* You need [QT add-in for Visual Studio](https://wiki.qt.io/Visual_Studio_Add-in)
+For Visual Studio 2017 or newer, open _Tools > Extensions and Updates > Online_. Search for QT. Install QT Visual Studio tools
 * Restart Visual Studio
 * Open solution file from Visual Studio: `projects\msvc\GLideN64.sln`
 * Open QT5 - QTOptions dialog and add path to your QT build
@@ -97,7 +96,7 @@ For Visual Studio 2015 or newer, open _Tools > Extensions and Updates > Online_.
 
 ### Prerequisites (CMD):
 * Basic knowledge of DOS or CMD
-* Run the command `projects\msvc\GLideN64_builder.cmd` and follow the instructions
+* Run the command `projects\msvc\GLideN64_Builder.cmd` and follow the instructions
 * Set some third party tools in PATH which are a prerequisite: [`7z`](https://www.7-zip.org), [`git`](https://git-scm.com/download/win) and `curl`
 * [`curl`](https://curl.se/windows) is optional, used to download and autoconfigure [the precompiled Qt](#lazy-way) for _v141_ / _v142_ PlatformToolsets (VS2017-2019)
 * Pay attention to what you don't want to build
