@@ -45,10 +45,10 @@ GLideNUI uses static build of QT libraries. You may build them from sources (rig
 
 * Download archive with static QT build
    * x86 <br/>
-    Visual Studio 2017 [qt-5_15-x86-msvc2017-static.7z](https://github.com/gonetz/GLideN64/releases/download/qt_build/qt-5_15-x86-msvc2017-static.7z)
+    Visual Studio 2026 [qt-5_15-x86-msvc2026-static.7z](https://github.com/gonetz/GLideN64/releases/download/qt_build/qt-5_15-x86-msvc2026-static.7z)
    * x64 <br/>
-    Visual Studio 2017 [qt-5_15-x64-msvc2017-static.7z](https://github.com/gonetz/GLideN64/releases/download/qt_build/qt-5_15-x64-msvc2017-static.7z)
-* Unpack it somewhere, for example to `C:\QT`. You should get `C:\QT\qt-5_15-x86-msvc2017-static`
+    Visual Studio 2026 [qt-5_15-x64-msvc2026-static.7z](https://github.com/gonetz/GLideN64/releases/download/qt_build/qt-5_15-x64-msvc2026-static.7z)
+* Unpack it somewhere, for example to `C:\QT`. You should get `C:\QT\qt-5_15-x86-msvc2026-static`
 * Go to [Setup Visual Studio to work with QT](#setup-visual-studio-to-work-with-qt)
 
 ### Right way:
