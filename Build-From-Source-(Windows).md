@@ -59,7 +59,7 @@ GLideNUI uses static build of QT libraries. You may build them from sources (rig
 * Python is necessary for building QT from sources. Download and install [Python for Windows](https://www.python.org/downloads/windows) somewhere. This instruction implies that it is installed in `C:\Tools\Python`
 * Perl also can be handy. Download and install [Perl for Windows](https://www.perl.org/get.html) somewhere. This instruction implies that it is installed in `C:\Tools\Perl`
 * jom. jom is a clone of nmake to support the execution of multiple independent commands in parallel. It works much faster than nmake on PC with multicore CPU. Download [binary package](https://wiki.qt.io/Jom#Download_the_binary_package) and unpack somewhere. This instruction implies that it is unpacked to `C:\Tools\jom`
-* QT should be linked with system zlib library, not with the one provided by QT. Otherwise, QT zlib symbols will conflict with plugin's ones and **zstd** will not work. You may use static zlib library package provided by vcpkg. Go to folder where vcpkg is installed and copy vcpkg\packages\zlib_x86-windows-static folder to C:\QT\
+* QT should be linked with system zlib library, not with the one provided by QT. Otherwise, QT zlib symbols will conflict with plugin's ones and **zstd** will not work. You may use static zlib library package provided by vcpkg. Go to folder where vcpkg is installed and copy `vcpkg\packages\zlib_x86-windows-static` folder to `C:\QT\`
 
 **Build steps:**
 * Open Visual Studio command prompt. In command line window type
