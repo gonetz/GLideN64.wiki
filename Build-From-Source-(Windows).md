@@ -5,6 +5,8 @@
 * MS Visual Studio 2017 or newer
 * [Git for Windows](https://git-scm.com/download/win), download and install. Open Git Bash console in your workspace folder, to clone type:
   > `git clone https://github.com/gonetz/GLideN64.git`
+* GLideN64 uses [vcpkg](https://vcpkg.io/en/) package manager for external libraries, such as libpng and zlib.
+[install and setup instruction](https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-powershell)
 * Advanced users who prefer to use CMD, [this way](#optional-batch-script)
 * Set user environment variables. Run: `rundll32 sysdm.cpl,EditEnvironmentVariables` then New. Or right click on:
   > _This Computer > Properties > Additional system settings > Environment variables > New_
@@ -57,17 +59,20 @@ GLideNUI uses static build of QT libraries. You may build them from sources (rig
 * Python is necessary for building QT from sources. Download and install [Python for Windows](https://www.python.org/downloads/windows) somewhere. This instruction implies that it is installed in `C:\Tools\Python`
 * Perl also can be handy. Download and install [Perl for Windows](https://www.perl.org/get.html) somewhere. This instruction implies that it is installed in `C:\Tools\Perl`
 * jom. jom is a clone of nmake to support the execution of multiple independent commands in parallel. It works much faster than nmake on PC with multicore CPU. Download [binary package](https://wiki.qt.io/Jom#Download_the_binary_package) and unpack somewhere. This instruction implies that it is unpacked to `C:\Tools\jom`
+* system zlib. QT should be linked with system zlib library, not with the one provided by QT. Otherwise QT zlib symbols will conflict with plugin's one and zstd won't work. You may use static zlib library package provided by vcpkg. Go to folder where vcpkg is installed and copy vcpkg\packages\zlib_x86-windows-static folder to C:\QT\
 
 **Build steps:**
 * Open Visual Studio command prompt. In command line window type
 ```
 SET PATH=C:\Tools\Python;C:\Tools\Perl\bin;C:\Tools\jom;%PATH%
+set INCLUDE=C:\Qt\zlib_x64-windows-static\include;%INCLUDE%
+set LIB=C:\Qt\zlib_x64-windows-static\lib;%LIB%
 git clone git://code.qt.io/qt/qt5.git -b 5.15
 cd qt5
 git submodule update --init --recursive
 mkdir qt5-build
 cd qt5-build
-..\configure -no-freetype -qt-libpng -qt-zlib -qt-pcre -qt-libjpeg -c++std c++11 -mp -debug-and-release -opensource -confirm-license -static -static-runtime -make libs -nomake tools -nomake examples -nomake tests -prefix C:\Qt\qt-5_15-x86-msvc2017-static -platform win32-msvc2017 -opengl desktop -no-openssl -style-windowsvista -optimize-size
+..\configure -no-freetype -qt-libpng -system-zlib -qt-pcre -qt-libjpeg -c++std c++11 -mp -debug-and-release -opensource -confirm-license -static -static-runtime -make libs -nomake tools -nomake examples -nomake tests -prefix C:\Qt\qt-5_15-x64-msvc2026-static -platform x86_64-msvc2026 -opengl desktop -no-openssl -style-windowsvista -optimize-size -DZLIB_USE_STATIC_LIBS=ON
 jom
 jom install
 ```
